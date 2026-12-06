@@ -1,17 +1,17 @@
 ---
-
 name: whatdidimiss
 description: Lightweight post-hunt review. Identifies overlooked attack surfaces, untested hypotheses, incomplete investigations, and missed vulnerability opportunities after a hunt completes.
+---
 
-whatdidimiss
+# whatdidimiss
 
-Objective
+## Objective
 
 After every completed hunt, independently review the hunt and answer:
 
 "What did we miss?"
 
-Instructions
+## Instructions
 
 1. Review existing hunt artifacts, findings, agent notes, recon results, and testing history.
 2. Identify interesting endpoints, assets, parameters, behaviors, or responses that were discovered but not investigated.
@@ -22,39 +22,34 @@ Instructions
 7. Prioritize opportunities based on evidence, potential impact, and testing effort.
 8. Never invent vulnerabilities or exceed authorized scope.
 
-Output
+## Output
 
 Produce a concise report:
 
-What Did We Miss?
+# What Did We Miss?
 
-1. Missed Opportunities
-
+### 1. Missed Opportunities
 What was overlooked and why it matters.
 
-2. Untested Areas
-
+### 2. Untested Areas
 Relevant attack surfaces or vulnerability classes that were not sufficiently investigated.
 
-3. Suspicious Evidence
-
+### 3. Suspicious Evidence
 Interesting observations that deserve another look.
 
-4. Recommended Actions
-
+### 4. Recommended Actions
 Specific follow-up tasks, prioritized:
 
 - P1: High-value opportunities
 - P2: Worth investigating
 - P3: Low-priority opportunities
 
-5. Final Verdict
-
+### 5. Final Verdict
 - Hunt coverage: Good / Incomplete
 - Meaningful gaps: Yes / No
 - Follow-up tasks: Number
 
-Rules
+## Rules
 
 - Be concise and evidence-driven.
 - Do not repeat the original hunt report.
