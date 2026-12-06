@@ -1,9 +1,4 @@
----
-name: whatdidimiss
-description: Lightweight post-hunt review. Identifies overlooked attack surfaces, untested hypotheses, incomplete investigations, and missed vulnerability opportunities after a hunt completes.
----
-
-# whatdidimiss
+# what-did-imiss
 
 ## Objective
 
